@@ -60,6 +60,7 @@ Plugin and app ship as a matched pair. The plugin declares the matching app vers
 
 | Plugin | Client | Notes |
 |---|---|---|
+| 2.3.18 | 2.8.5 | See CHANGELOG — 2.3.18 (no API change; client 2.8.5 pull-to-close/refresh, festival headwear, voice/text action commands, drag throw reaction) |
 | 2.3.17 | 2.8.4 | See CHANGELOG — 2.3.17 (no API change; client 2.8.4 unifies UI transitions in the HyperOS4 soft-spring style) |
 | 2.3.16 | 2.8.3 | See CHANGELOG — 2.3.16 (no API change; client 2.8.3 fixes pet ghosting) |
 | 2.3.15 | 2.8.2 | See CHANGELOG — 2.3.15 (no API change; client 2.8.2 restores the full animation set, cascading right-click menu, festival linkage, adds a Linux build) |
